@@ -58,6 +58,9 @@ Divide dos fracciones, producto de extremos entre producto de medios.
 
 Devuelve la fracción resultante de la división.
 
+## Release 1.0
+Una vez realizada todas las ampliaciones nombradas antes, se liberará la realease-1.0 con toda su funcionalidad.
+
 
 
 
