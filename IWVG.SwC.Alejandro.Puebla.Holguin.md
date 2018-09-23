@@ -22,7 +22,7 @@ El proyecto consta de cuatro clases:
 * **Fraction**, maneja fracciones matemáticas.
 
 ### Point
-#### **public boolean equals(Point point)**
+#### **public boolean isEquals(Point point)**
 
 Determina si dos puntos son iguales o no. Un punto será considerado igual a otro cuando coincidan sus coordenadas x e y, respectivamente.
 
